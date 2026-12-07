@@ -1,6 +1,6 @@
 program = $<.gets.chomp
 available = program.chars.tally
-road = "roygbv" * program.size * 6
+road = "roygbv" * program.size
 start = 0
 until available.empty?
   start, c = available.keys.map { |it|
