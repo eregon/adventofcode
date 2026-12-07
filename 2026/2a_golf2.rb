@@ -1,0 +1,1 @@
+w=gets.chomp;s=0;w.chars{s=("roygbv"*10e6).index(it,s+1)};p s

@@ -1,0 +1,1 @@
+r="oygbvr".chars.cycle;d=0;gets.chomp.chars{d+=1until r.next==it;d+=1};p d
