@@ -1,0 +1,1 @@
+p$<.map(&:to_i).tally.max_by(3){_2}.map{it[0]}.reduce:*
